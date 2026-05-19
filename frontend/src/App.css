@@ -1,0 +1,117 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    background:#eef2ff;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.form{
+    background:white;
+    padding:35px;
+    width:450px;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.2);
+}
+
+.form h2{
+    text-align:center;
+    color:#4338ca;
+}
+
+.form input,
+.form textarea,
+.searchBox input,
+.chatbox textarea,
+.card textarea{
+
+    padding:12px;
+    border:1px solid #c7d2fe;
+    border-radius:8px;
+    outline:none;
+}
+
+button{
+
+    padding:12px;
+    border:none;
+    background:#4338ca;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#312e81;
+}
+
+.dashboard{
+    padding:20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.dashboard h1{
+    text-align:center;
+    color:#1e1b4b;
+    margin-bottom:25px;
+}
+
+.card,
+.chatbox{
+
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:15px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.15);
+}
+
+.card h3{
+    color:#4338ca;
+}
+
+.searchBox{
+    display:flex;
+    gap:10px;
+    margin:20px 0;
+}
+
+.searchBox input{
+    flex:1;
+}
+
+p{
+    line-height:1.5;
+}
+
+textarea{
+    min-height:90px;
+}
+.ai-output{
+
+    white-space:pre-wrap;
+
+    background:#f8fafc;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-top:15px;
+
+    line-height:1.7;
+
+    border-left:5px solid #4338ca;
+}
