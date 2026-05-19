@@ -26,7 +26,7 @@ function Dashboard() {
 
             const res = await axios.get(
 
-                "http://localhost:5000/api/complaints",
+                "https://siddhi-gupta-186-fsd-ese-ai-based-smart.onrender.com/api/complaints",
 
                 {
                     headers: {
@@ -56,7 +56,7 @@ function Dashboard() {
 
             await axios.delete(
 
-                `http://localhost:5000/api/complaints/${id}`,
+                `https://siddhi-gupta-186-fsd-ese-ai-based-smart.onrender.com/api/complaints/${id}`,
 
                 {
                     headers: {
@@ -80,7 +80,7 @@ function Dashboard() {
 
             await axios.put(
 
-                `http://localhost:5000/api/complaints/${id}`,
+                `https://siddhi-gupta-186-fsd-ese-ai-based-smart.onrender.com/api/complaints/${id}`,
 
                 {
                     status: "Resolved"
@@ -108,7 +108,7 @@ async (value) => {
 
         const res = await axios.get(
 
-            `http://localhost:5000/api/complaints/search?search=${value}`,
+            `https://siddhi-gupta-186-fsd-ese-ai-based-smart.onrender.com/api/complaints/search?search=${value}`,
 
             {
                 headers: {

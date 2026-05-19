@@ -38,7 +38,7 @@ function Signup() {
 
             await axios.post(
 
-                "http://localhost:5000/api/auth/signup",
+                "https://siddhi-gupta-186-fsd-ese-ai-based-smart.onrender.com/api/auth/signup",
 
                 formData
             );

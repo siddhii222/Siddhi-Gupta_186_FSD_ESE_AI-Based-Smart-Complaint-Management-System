@@ -40,7 +40,7 @@ function ComplaintForm({ fetchComplaints }) {
 
             await axios.post(
 
-                "http://localhost:5000/api/complaints",
+                "https://siddhi-gupta-186-fsd-ese-ai-based-smart.onrender.com/api/complaints",
 
                 complaint,
 

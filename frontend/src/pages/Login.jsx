@@ -37,7 +37,7 @@ function Login() {
 
             const res = await axios.post(
 
-                "http://localhost:5000/api/auth/login",
+                "https://siddhi-gupta-186-fsd-ese-ai-based-smart.onrender.com/api/auth/login",
 
                 formData
             );
